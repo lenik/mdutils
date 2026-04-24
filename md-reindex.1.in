@@ -1,0 +1,69 @@
+.TH md-reindex 1 "@PROJECT_YEAR@" "@PROJECT_VERSION@" "User Commands"
+.SH NAME
+md-reindex \- re-index markdown heading numbers
+.SH SYNOPSIS
+.B md-reindex
+.RI [ OPTION ]...
+.RI [ FILE ]...
+.SH DESCRIPTION
+Re-index heading numbers in each
+.I FILE
+in place by default. If
+.I FILE
+is a single dash
+.RB ( \- ),
+read standard input and write to standard output.
+If no
+.I FILE
+is given, read standard input.
+.PP
+Detected heading index patterns are rewritten to sequential numbering
+\(em including multi-level formats such as
+.B 1.1
+and
+.B 1.1.1 .
+A single numeric heading without a detectable pattern is preserved.
+.SH OPTIONS
+.TP
+.BR \-c ", " \-\-stdout
+Write processed output to standard output.
+.TP
+.BR \-k ", " \-\-backup
+Before writing to a file, keep an existing target copy with
+.B .bak
+extension.
+.TP
+.BR \-o " DIR, " \-\-outdir " DIR"
+Write processed files to
+.IR DIR
+using the same basename.
+.TP
+.BR \-v ", " \-\-verbose
+Increase log verbosity.
+.TP
+.BR \-q ", " \-\-quiet
+Reduce log verbosity.
+.TP
+.BR \-h ", " \-\-help
+Print a usage summary and exit successfully.
+.TP
+.B \-\-version
+Print version and license information and exit successfully.
+.SH EXIT STATUS
+.TP
+.B 0
+Success.
+.TP
+.B 1
+An error occurred (invalid options, unreadable file, or I/O error).
+.SH AUTHOR
+Written by @PROJECT_AUTHOR@ <@PROJECT_EMAIL@>.
+.SH COPYRIGHT
+Copyright \(co @PROJECT_YEAR@.
+License AGPL-3.0-or-later. This is free software: you are free to change and
+redistribute it under the terms of the GNU Affero General Public License.
+There is NO WARRANTY, to the extent permitted by law.
+See the LICENSE file in the source distribution for the full license text,
+including supplemental terms stating this project opposes AI exploitation and
+AI hegemony, and rejects mindless MIT-style licensing and politically naive
+BSD-style licensing.
