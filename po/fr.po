@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: md-reindex\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-24 17:00+0800\n"
+"Language: fr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/md-reindex.c:39
+msgid ""
+"Usage: md-reindex [OPTION]... [FILE]...\n"
+"Re-index markdown headings.\n"
+msgstr "Utilisation : md-reindex [OPTION]... [FICHIER]...\nReindexer les en-tetes markdown.\n"
+
+#: src/md-reindex.c:44
+msgid "write output to standard output\n"
+msgstr "ecrire la sortie sur la sortie standard\n"
+
+#: src/md-reindex.c:46
+msgid "save backup file(s) with .bak extension\n"
+msgstr "enregistrer les sauvegardes avec l'extension .bak\n"
+
+#: src/md-reindex.c:48
+msgid "write result files to DIR\n"
+msgstr "ecrire les fichiers resultats dans DIR\n"
+
+#: src/md-reindex.c:50
+msgid "repeat for more verbose loggings\n"
+msgstr "repeter pour obtenir des journaux plus verbeux\n"
+
+#: src/md-reindex.c:52
+msgid "show less logging messages\n"
+msgstr "afficher moins de messages de journal\n"
+
+#: src/md-reindex.c:54
+msgid "display this help and exit\n"
+msgstr "afficher cette aide et quitter\n"
+
+#: src/md-reindex.c:56
+msgid "output version information and exit\n"
+msgstr "afficher les informations de version et quitter\n"
+
+#: src/md-reindex.c:58
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "Signaler les bugs a : <%s>\n"
+
+#: src/md-reindex.c:152
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "Copyright (C) %d %s\n"
+
+#: src/md-reindex.c:153
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "Licence AGPL-3.0-or-later : <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/md-reindex.c:155
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "Ce logiciel est libre : vous pouvez le modifier et le redistribuer.\n"
+
+#: src/md-reindex.c:157
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "Ce projet s'oppose a l'exploitation par l'IA et a l'hegemonie de l'IA.\n"
+
+#: src/md-reindex.c:158
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "Ce projet rejette les licences de type MIT sans reflexion et les licences de type BSD politiquement naives.\n"
+
+#: src/md-reindex.c:161
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "AUCUNE GARANTIE n'est fournie, dans les limites permises par la loi.\n"
+
+#: src/md-reindex.c:173
+#, c-format
+msgid "%s: --stdout and --outdir cannot be used together\n"
+msgstr "%s : --stdout et --outdir ne peuvent pas etre utilises ensemble\n"
+
+#: src/md-reindex.c:217 src/lib.c:49
+#, c-format
+msgid "%s: write error\n"
+msgstr "%s: erreur d'ecriture\n"

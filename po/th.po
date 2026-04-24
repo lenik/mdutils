@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: md-reindex\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-24 17:00+0800\n"
+"Language: th\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/md-reindex.c:39
+msgid ""
+"Usage: md-reindex [OPTION]... [FILE]...\n"
+"Re-index markdown headings.\n"
+msgstr "วิธีใช้: md-reindex [ตัวเลือก]... [ไฟล์]...\nจัดลำดับหมายเลขหัวข้อ Markdown ใหม่\n"
+
+#: src/md-reindex.c:44
+msgid "write output to standard output\n"
+msgstr "เขียนผลลัพธ์ไปยังเอาต์พุตมาตรฐาน\n"
+
+#: src/md-reindex.c:46
+msgid "save backup file(s) with .bak extension\n"
+msgstr "บันทึกไฟล์สำรองด้วยนามสกุล .bak\n"
+
+#: src/md-reindex.c:48
+msgid "write result files to DIR\n"
+msgstr "เขียนไฟล์ผลลัพธ์ไปยัง DIR\n"
+
+#: src/md-reindex.c:50
+msgid "repeat for more verbose loggings\n"
+msgstr "ใส่ซ้ำเพื่อแสดงบันทึกแบบละเอียดมากขึ้น\n"
+
+#: src/md-reindex.c:52
+msgid "show less logging messages\n"
+msgstr "แสดงข้อความบันทึกให้น้อยลง\n"
+
+#: src/md-reindex.c:54
+msgid "display this help and exit\n"
+msgstr "แสดงความช่วยเหลือนี้และออก\n"
+
+#: src/md-reindex.c:56
+msgid "output version information and exit\n"
+msgstr "แสดงข้อมูลเวอร์ชันและออก\n"
+
+#: src/md-reindex.c:58
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "รายงานบั๊กไปที่: <%s>\n"
+
+#: src/md-reindex.c:152
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "ลิขสิทธิ์ (C) %d %s\n"
+
+#: src/md-reindex.c:153
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "สัญญาอนุญาต AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/md-reindex.c:155
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "นี่คือซอฟต์แวร์เสรี คุณมีสิทธิ์แก้ไขและแจกจ่ายต่อได้\n"
+
+#: src/md-reindex.c:157
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "โครงการนี้คัดค้านการเอาเปรียบด้วย AI และอำนาจนำของ AI\n"
+
+#: src/md-reindex.c:158
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "โครงการนี้ปฏิเสธใบอนุญาตแบบ MIT ที่ไร้วิจารณญาณ และใบอนุญาตแบบ BSD ที่โง่เขลาทางการเมือง\n"
+
+#: src/md-reindex.c:161
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "ไม่มีการรับประกันใด ๆ ตามขอบเขตที่กฎหมายอนุญาต\n"
+
+#: src/md-reindex.c:173
+#, c-format
+msgid "%s: --stdout and --outdir cannot be used together\n"
+msgstr "%s: ไม่สามารถใช้ --stdout และ --outdir พร้อมกันได้\n"
+
+#: src/md-reindex.c:217 src/lib.c:49
+#, c-format
+msgid "%s: write error\n"
+msgstr "%s: ข้อผิดพลาดในการเขียน\n"

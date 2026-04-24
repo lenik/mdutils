@@ -1,0 +1,15 @@
+Source: mdutils
+Section: utils
+Priority: optional
+Maintainer: Lenik <mdutils@bodz.net>
+Build-Depends: debhelper-compat (= 13), meson, ninja-build, pkgconf, check, libbas-c-dev
+Standards-Version: 4.6.0
+Homepage: https://github.com/lenik/mdutils
+Rules-Requires-Root: no
+
+Package: mdutils
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Markdown utilities
+ mdutils is a small collection of Markdown-focused CLI tools.
+ It currently ships the md-reindex tool.

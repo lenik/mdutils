@@ -1,0 +1,11 @@
+mdutils (1.0.0) testing; urgency=medium
+
+  * md-reindex: implement markdown heading re-index workflow.
+  * Add CLI options: --stdout, --backup, --outdir.
+  * Default to in-place rewrite for file inputs.
+  * Support prefix/suffix heading index patterns.
+  * Reset deeper heading counters when upper level changes.
+  * Update tests, docs, man page, and completion.
+  * Refresh gettext catalogs and language translations.
+
+ -- Lenik (谢继雷) <lenik@bodz.net>  Fri, 24 Apr 2026 00:00:00 +0000
